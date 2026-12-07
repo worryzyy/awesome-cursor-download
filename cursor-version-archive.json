@@ -3,11 +3,11 @@
     "date": "2026-12-04",
     "platforms": {
       "windows": {
-        "url": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/system-setup/CursorSetup-x64-3.33.23.exe",
+        "url": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/system-setup/GrokBuildSetup-x64-3.33.23.exe",
         "checksum": "2e11a4762cfadb754c867325465bb36973a214ed"
       },
       "windows_arm64": {
-        "url": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/arm64/system-setup/CursorSetup-arm64-3.33.23.exe",
+        "url": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/arm64/system-setup/GrokBuildSetup-arm64-3.33.23.exe",
         "checksum": "2e11a4762cfadb754c867325465bb36973a214ed"
       },
       "mac": {
