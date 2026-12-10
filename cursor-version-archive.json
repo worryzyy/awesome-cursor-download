@@ -1,4 +1,38 @@
 {
+  "3.34.7": {
+    "date": "2026-12-10",
+    "platforms": {
+      "windows": {
+        "url": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/x64/system-setup/GrokBuildSetup-x64-3.34.7.exe",
+        "checksum": "10b615d7de9ede7eac520f24017dcc3f9ac8cdbc"
+      },
+      "windows_arm64": {
+        "url": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/arm64/system-setup/GrokBuildSetup-arm64-3.34.7.exe",
+        "checksum": "10b615d7de9ede7eac520f24017dcc3f9ac8cdbc"
+      },
+      "mac": {
+        "url": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/darwin/universal/GrokBuild-darwin-universal.dmg",
+        "checksum": "10b615d7de9ede7eac520f24017dcc3f9ac8cdbc"
+      },
+      "mac_intel": {
+        "url": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/darwin/x64/GrokBuild-darwin-x64.dmg",
+        "checksum": "10b615d7de9ede7eac520f24017dcc3f9ac8cdbc"
+      },
+      "mac_arm64": {
+        "url": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/darwin/arm64/GrokBuild-darwin-arm64.dmg",
+        "checksum": "10b615d7de9ede7eac520f24017dcc3f9ac8cdbc"
+      },
+      "linux": {
+        "url": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/linux/x64/Cursor-3.34.7-x86_64.AppImage",
+        "checksum": "10b615d7de9ede7eac520f24017dcc3f9ac8cdbc"
+      },
+      "linux_arm64": {
+        "url": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/linux/arm64/Cursor-3.34.7-aarch64.AppImage",
+        "checksum": "10b615d7de9ede7eac520f24017dcc3f9ac8cdbc"
+      }
+    },
+    "changelog": "N/A"
+  },
   "3.33.38": {
     "date": "2026-12-09",
     "platforms": {
